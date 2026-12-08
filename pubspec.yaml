@@ -1,0 +1,32 @@
+name: news_reader
+description: A News Reader app with offline bookmarks, search, theming and mock auth.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  dio: ^5.7.0
+  go_router: ^14.2.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.2
+  cached_network_image: ^3.4.1
+  url_launcher: ^6.3.0
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.13
+  freezed: ^4.0.3
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
