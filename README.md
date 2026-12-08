@@ -96,3 +96,42 @@ test/                            # validators, repository, view-models, login wi
 - Authentication is mocked; no backend is contacted.
 - Offline reading of bookmarks covers article text; thumbnails appear offline only if they were loaded before.
 - Offline feed shows the most recent first page that was loaded successfully.
+
+---
+
+## Application Screenshots
+
+### Login
+![Login Screen](screenshots/01-login.jpeg)
+
+### Home — News Feed
+![Home Feed](screenshots/02-home-feed.jpeg)
+
+### Article Details
+![Article Details](screenshots/03-article-details.jpeg)
+
+### Offline Bookmarks
+![Bookmarks](screenshots/04-bookmarks.jpeg)
+
+### Loading State
+![Loading State](screenshots/05-loading-state.jpeg)
+
+## Download Android APK
+
+Download the latest Android release:
+
+[**Download News Reader APK**](https://github.com/niranjansamantaray03-collab/news_reader/releases/latest/download/news-reader.apk)
+
+### Installation
+1. Download `news-reader.apk` on your Android device.
+2. Open the downloaded APK.
+3. Allow installation from this source if Android requests permission.
+4. Complete installation and launch News Reader.
+
+## Assessment Deliverables
+
+- Flutter source code and project documentation.
+- Android release APK.
+- Application screenshots.
+- Unit and widget tests.
+
